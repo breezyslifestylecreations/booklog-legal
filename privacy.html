@@ -29,21 +29,21 @@
 <h2>2. The short version</h2>
 <ul>
 <li>Your library, notes, goals, shelves, lists and cover photos are stored <strong>on your phone</strong>.</li>
-<li>If you create an <strong>optional account</strong>, a copy of your library and your cover photos is stored in the cloud so you can restore it on a new phone.</li>
+<li>There are <strong>no accounts</strong>, and we do not run servers that store your library. You can save a backup file wherever you choose.</li>
 <li>We do <strong>not</strong> show ads, we do <strong>not</strong> sell your personal information, and we do <strong>not</strong> track you across other apps or websites.</li>
-<li>You can delete your account and cloud backup from inside the app at any time (Settings, then Profile and backup, then Delete my account).</li>
+<li>You can delete your information at any time by deleting books, notes and photos in the app, or by uninstalling the app.</li>
 </ul>
 <h2>3. Information we handle</h2>
 <h3>3.1 Information that stays on your phone</h3>
-<p>Everything you add to the app is saved in the app&#x27;s storage on your device: books, authors, genres, series, formats, bookshelves, reading lists, reading progress, notes and your answers to reflection questions, reading goals, theme and font choices, and cover photos you take or upload. We do not receive this information unless you turn on cloud backup by creating an account.</p>
-<h3>3.2 Account information (optional)</h3>
-<p>If you create an account we collect your <strong>email address</strong> and a <strong>password</strong>. Sign-in is handled by Google&#x27;s Firebase Authentication service. We cannot see your password. We also receive a unique account ID.</p>
-<h3>3.3 Cloud backup (only if you have an account)</h3>
-<p>When you are signed in, the app uploads a backup of your library data (including notes and goals) and your cover photos to cloud storage provided by Google Firebase. Backups are linked to your account and are not shared with other users.</p>
-<h3>3.4 Book lookups</h3>
-<p>When you scan or type an ISBN, the app sends that ISBN to <strong>Open Library</strong> and <strong>Google Books</strong> to fetch the title, author, cover image and similar details. These services will also see your device&#x27;s IP address, as with any internet request. The ISBN is not linked to your name or email by us.</p>
+<p>Everything you add to the app is saved in the app&#x27;s storage on your device: books, authors, genres, series, formats, bookshelves, reading lists, reading progress, notes and your answers to reflection questions, reading goals, theme and font choices, and cover photos you take or upload. We do not receive this information. We do not operate servers that store it.</p>
+<h3>3.2 Backups you create</h3>
+<p>The app can save your library (including notes, goals and the cover photos you added) to a backup file. You choose where that file goes, for example Google Drive, iCloud Drive, your Files app or an email to yourself. We do not receive the file, and we cannot see, recover or delete it. Where you save it is covered by that service&#x27;s own privacy policy.</p>
+<h3>3.3 Book lookups</h3>
+<p>When you scan, type or batch scan an ISBN, the app sends that ISBN to <strong>Open Library</strong> and <strong>Google Books</strong> to fetch details such as the title, author, cover image, page count, genres, publisher, format, and series information (which series a book belongs to, its number in the series, and how many books the series has). These services will also see your device&#x27;s IP address, as with any internet request. The ISBN is not linked to your name or email by us. Series and genre details are suggestions that may be incomplete or wrong, and you can change them in the app.</p>
+<h3>3.4 Optional Hardcover connection</h3>
+<p>You can choose to add your own free <strong>Hardcover</strong> API token in Settings (Book data sources) to get better series details. This is off unless you add a token. If you do, the token is stored only on your phone, and each lookup sends the ISBN and your token to Hardcover. Because the token belongs to your Hardcover account, Hardcover can see those requests as coming from your account. We do not receive your token or your Hardcover account details. You can remove the token at any time in Settings. Hardcover&#x27;s own terms and privacy policy apply to that service.</p>
 <h3>3.5 Camera and photos</h3>
-<p>The app asks for access to your camera to read barcodes and to photograph book covers, and to your photo library if you choose a cover from your gallery. Barcodes are read on your device. Photos you choose are copied into the app&#x27;s storage on your phone. They leave your phone only if you have cloud backup turned on.</p>
+<p>The app asks for access to your camera to read barcodes and to photograph book covers, and to your photo library if you choose a cover from your gallery. Barcodes are read on your device. Photos you choose are copied into the app&#x27;s storage on your phone. They leave your phone only if you save a backup file and share it somewhere.</p>
 <h3>3.6 Fonts</h3>
 <p>To display some fonts, the app downloads them from <strong>Google Fonts</strong>. Google receives your device&#x27;s IP address when this happens.</p>
 <h3>3.7 Subscriptions</h3>
@@ -55,7 +55,7 @@
 <h2>4. How we use information and our legal bases</h2>
 <p>We use information only to run the app and to look after you as a user:</p>
 <ul>
-<li>to provide the app, your account and cloud backup (needed to perform our contract with you);</li>
+<li>to provide the app and its backup and restore feature (needed to perform our contract with you);</li>
 <li>to look up book details you ask for (needed to perform our contract with you);</li>
 <li>to process subscription status and provide paid features (needed to perform our contract with you);</li>
 <li>to keep the service secure and prevent abuse (our legitimate interests);</li>
@@ -73,8 +73,8 @@
 <h2>6. Who we share information with</h2>
 <p>We share information only with service providers who help us run the app, and only as needed:</p>
 <ul>
-<li><strong>Google (Firebase Authentication and Cloud Storage):</strong> accounts and cloud backup.</li>
 <li><strong>Google Books and Open Library (operated by the Internet Archive):</strong> book details for ISBNs you look up.</li>
+<li><strong>Hardcover (only if you add your own token):</strong> book and series details for ISBNs you look up. Your token identifies your Hardcover account to Hardcover.</li>
 <li><strong>Google Fonts:</strong> font files.</li>
 <li><strong>Apple and Google (app stores):</strong> payments and subscription status.</li>
 </ul>
@@ -85,13 +85,14 @@
 <h2>8. How long we keep information</h2>
 <ul>
 <li><strong>On your phone:</strong> until you delete it in the app or uninstall the app.</li>
-<li><strong>Account and cloud backup:</strong> until you delete your account. When you delete your account in the app, we delete your account and your cloud backup. Providers may keep limited backup copies for a short period under their own policies before they are overwritten.</li>
+<li><strong>Hardcover token (if you add one):</strong> stored on your phone until you remove it in Settings or uninstall the app.</li>
+<li><strong>Backup files you create:</strong> wherever you saved them, under your control. We cannot delete them for you.</li>
 <li><strong>Feedback emails:</strong> for as long as needed to respond and improve the app, then deleted.</li>
 <li><strong>Legal records:</strong> anything we must keep by law (for example tax records) for the required period.</li>
 </ul>
 <h2>9. Your rights and choices</h2>
-<p>You can <strong>access, correct and delete</strong> much of your information directly in the app. You can also contact us to exercise your rights.</p>
-<p><strong>Everyone:</strong> you can turn off cloud backup, sign out, delete books, notes and photos, delete your account in the app, and remove app permissions in your phone settings.</p>
+<p>You can <strong>access, correct and delete</strong> your information directly in the app, because it is stored on your device. You can also contact us to exercise your rights, although we will usually have no personal information about you to act on.</p>
+<p><strong>Everyone:</strong> you can export your library to a backup file, delete books, notes and photos, uninstall the app to remove everything it stores on your phone, and remove app permissions in your phone settings.</p>
 <p><strong>European Economic Area, United Kingdom and Switzerland (GDPR / UK GDPR):</strong> you have the right to access your data, correct it, have it erased, restrict or object to processing, receive a portable copy, and withdraw consent at any time. You also have the right to complain to your local data protection authority (in the UK, the Information Commissioner&#x27;s Office).</p>
 <p><strong>California and other US states (CCPA/CPRA and similar laws):</strong> you have the right to know what personal information we collect and why, to request a copy, to correct and delete it, and not to be discriminated against for using these rights. We do not sell or share personal information as those terms are defined by these laws. You can use an authorised agent to make a request, and we may need to verify your identity.</p>
 <p><strong>Canada (PIPEDA, and provincial laws such as Quebec&#x27;s Law 25):</strong> you may ask for access to your personal information, challenge its accuracy, withdraw consent, and ask questions about how we handle it. You can complain to the Office of the Privacy Commissioner of Canada or your provincial regulator.</p>
@@ -100,7 +101,7 @@
 <h2>10. Children</h2>
 <p>The app is not directed to children under 13, and we do not knowingly collect personal information from them. In some countries the minimum age is higher (for example 16 in parts of the European Union), and in those places you must meet the local minimum age or have a parent or guardian&#x27;s consent. If you believe a child has given us personal information, contact us and we will delete it.</p>
 <h2>11. Security and breaches</h2>
-<p>We use reasonable technical and organisational measures to protect information, including secure connections and access rules that limit each account to its own backup. No system is completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the authorities as the law requires.</p>
+<p>We use reasonable technical and organisational measures to protect information, including keeping your library on your device and using secure connections for lookups. No system is completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the authorities as the law requires.</p>
 <h2>12. Changes to this policy</h2>
 <p>We may update this policy. If we make important changes, we will tell you in the app or by another suitable method before they take effect where the law requires it. The &quot;Last updated&quot; date above shows the latest version.</p>
 <h2>13. Contact</h2>
